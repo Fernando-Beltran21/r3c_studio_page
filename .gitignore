@@ -1,0 +1,8 @@
+node_modules/
+package-lock.json
+config.php
+.env
+video/originales/*
+!video/originales/.gitkeep
+.DS_Store
+Thumbs.db
